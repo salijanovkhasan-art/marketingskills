@@ -54,3 +54,4 @@ All of this is done by `scripts/render.mjs`; you only write text and make images
 - `assets/fonts/` — Oswald, Montserrat (OFL).
 - `assets/pressa-logo.png`, `assets/telegram-cta.png` — brand assets cut from the user's own template.
 - `assets/reference/ref-1..6.jpg` — the original template slides; compare against them when checking a render.
+- `examples/benzin-ai92/` — a worked example: `carousel.json`, its backgrounds and the rendered slides.
